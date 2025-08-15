@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1>Welcome to the Inventory Management System</h1>
+    <p>This is the home page.</p>
+    {% if current_user.is_authenticated %}
+        <p>Hello, {{ current_user.full_name }}!</p>
+    {% endif %}
+</div>
+{% endblock %}

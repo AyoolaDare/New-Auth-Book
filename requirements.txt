@@ -1,6 +1,22 @@
-# Dev environment
-pip
-autopep8
-
-# App
-flask
+Flask==2.3.3
+psycopg2-binary
+SQLAlchemy==2.0.23
+alembic
+google-generativeai
+Flask-Login
+bcrypt
+pydantic[email]==2.5.2
+pytest
+pytest-cov
+factory-boy
+ruff
+black
+gunicorn
+python-dotenv
+Flask-Limiter
+Flask-WTF
+Flask-Migrate
+Flask-SQLAlchemy
+Flask-Cors
+PyJWT
+pre-commit
